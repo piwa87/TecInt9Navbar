@@ -1,5 +1,5 @@
 import { TheGreenButton } from "../components/Button";
-import { useNavigate } from "react-router"
+import { useNavigate } from "react-router-dom"
 
 export default function AfterSignUp() {
 

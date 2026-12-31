@@ -1,4 +1,4 @@
-import { useNavigate } from "react-router"
+import { useNavigate } from "react-router-dom"
 import { Icon } from '@iconify/react'
 
 export default function Home({ setUser }) {

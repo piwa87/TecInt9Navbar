@@ -2,7 +2,7 @@ import { TheGreenButton, RedButton } from "../components/Button";
 import { useEffect, useState } from "react";
 import GuestSignUpComponent from "../components/GuestSignUpComponent";
 import CarSignUpComponent from "../components/CarSignUpComponent";
-import { useNavigate } from "react-router";
+import { useNavigate } from "react-router-dom";
 import { fetchDuties, uploadSignUp } from "../api";
 import ExDetails from "../components/ExDetails";
 

@@ -1,4 +1,4 @@
-import { useNavigate } from "react-router";
+import { useNavigate } from "react-router-dom";
 import { TheGreenButton } from './Button';
 import { getWeekday, getMonth, getDayOfMonth, getYear } from "../api"
 
